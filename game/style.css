@@ -1,0 +1,36 @@
+/* Sunset Circuit GP: page chrome around the canvas. The game itself draws
+   everything on the canvas; this only centres it on a dark page. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0b0e13;
+  color: #e2e8f0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+#game {
+  display: block;
+  width: min(1280px, 100%);
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+  background: #4d9b3a;
+}
+
+#help {
+  margin: 0;
+  font-size: 15px;
+  color: #94a3b8;
+  letter-spacing: 0.02em;
+}
